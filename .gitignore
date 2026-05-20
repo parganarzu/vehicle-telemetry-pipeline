@@ -1,0 +1,11 @@
+output/
+data/raw_telemetry.csv
+__pycache__/
+*.pyc
+.DS_Store
+*.egg-info/
+dist/
+.env
+spark-warehouse/
+derby.log
+metastore_db/
